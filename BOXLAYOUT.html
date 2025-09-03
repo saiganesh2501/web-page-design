@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Page with Login</title>  
+  <style>
+    body{
+        align-items:center;
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: Arial, Helvetica, sans-serif;
+        color: white;
+        background-color:white;
+    }
+    .header{
+        background-color:black;
+        padding:10px 20px;
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        color:white;
+        width:100%;
+    }
+    .left-side{
+        display:flex;
+        align-items:center;
+        gap:10px;
+    }
+    .right-side{
+       display:flex;
+        align-items:center;
+        gap:10px;
+        padding:10px 40px 10px 20px;   }
+    .logo{
+        height:40px;
+    }
+    .right-side input{
+        padding:5px;
+        border-radius:5px;
+        border:1px solid black;
+    }
+    .product-list{
+        margin:10px;
+        border:2px solid black;
+    }
+    .product-item{
+      display: flex;
+      border:1px solid black;
+      padding: 10px;
+      background: white;
+      color: black;
+    }
+    .product-details{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 10px;
+    }
+    .product-image{
+      width: 150px;
+      height: 120px;
+      border: 1px solid #333;
+      margin-right: 20px;
+    }   
+    .tags{
+        margin-top:10px;
+        display: flex;
+        flex-direction:row;
+    }
+    .tag{
+        display:inline-block;
+        background-color:aqua;
+        color:black;
+        padding:5px 10px;
+        border-radius:5px;
+        margin:2px;
+        font-size:12px;
+    }
+    .contact{
+        background-color:rgb(255, 255, 255);
+        border:1px solid black;
+        box-sizing:border-box;
+        justify-content:center;
+        align-items:center;
+        color:black;
+        margin:5px;
+        padding:5px;
+        text-align:center;
+    }
+    .login-page{
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        height:300px;
+        background-color:rgb(255, 255, 255);
+        margin:20px;
+        border:1px solid black;
+        box-sizing:border-box;
+    }
+    .login-form{
+        display:flex;
+        flex-direction:column;
+        width:100%;
+        box-sizing: border-box;
+        height:300px;
+        align-items: center;
+        border:1px solid black;
+        padding:20px;
+    }
+    .login-form form{
+        display:flex;
+        flex-direction:column;
+        width:300px;
+    }
+    .login-form input{
+        margin-bottom:20px;
+        height: Auto;
+        border-radius:5px; 
+        border:1px solid black;
+        padding:20px;
+    }
+    .login-form button{
+        height:30px;
+        border-radius: 5px;
+        border:1px solid black;
+        background-color: aqua;
+        cursor: pointer;
+    }   
+    .login-form button:hover{
+        background-color: deepskyblue;
+    }
+    .lower-page{
+        display:flex;
+        flex-direction:column;
+        gap:15px;
+        padding:20px;
+        justify-content:center;
+        align-items:center;
+        margin:20px;
+        border:1px solid black;
+        box-sizing:border-box;
+    }
+    .lower-photo{
+        flex:1;
+        width:150px;
+        height:15px;
+        border:1px solid black;
+        color:black;
+        font-size:18px;
+        font-weight:bold;
+        text-align:center;
+        padding:10px;
+    }
+    .lower-content1{
+        flex:1;
+        width:150px;
+        height:15px;
+        text-align:center;
+        font-size:18px;
+        font-weight:bold;
+        color:black;
+        border:1px solid black;
+        padding:10px;
+    }
+    .lower-content2{
+        flex:1;
+        width:150px;
+        height:15px;
+        text-align:center;
+        font-size:18px;
+        font-weight:bold;
+        color:black;
+        border:1px solid black;
+        padding:10px;
+    }
+    .lower-content3{
+        flex:2;
+        width:150px;
+        height:15px;
+        text-align:center;
+        font-size:18px;
+        font-weight:bold;
+        color:black;
+        border:1px solid black;
+        padding:10px;
+    }
+
+
+  </style>
+</head>
+<body>
+<div class ="header">
+    <div class="left-side">
+        <img src="logo.png" alt="logo" class="logo">
+        <h2>Web Page</h2>
+        <button>Home</button>
+        <button>About</button>
+        <button>Contact</button>
+        <button>Admin</button>
+        <button>Add Product</button>
+    </div>
+    <div class="right-side">
+        <input type="text" placeholder="search...">
+        <button>search</button>
+    </div>
+</div>  
+<div class="product-list">
+    <div class="product-item">
+          <img src="photo1.jpg" alt="photo1" class="product-image">
+     <div class="product-details">
+         <h3> product name</h3>
+         <p> Description</p>
+          <div class="tags">
+            <span class="tag"> Tag1</span>
+            <span class="tag"> Tag2</span>
+            <span class="tag"> Tag3</span>
+           </div>
+      </div>
+    </div>
+       <div class="product-item">
+           <img src="photo2.jpg" alt="Photo2" class="product-image">
+         <div class="product-details">
+            <h3>Product Name</h3>
+            <p>Description</p>
+           <div class="tags">
+            <span class="tag">Tag1</span>
+            <span class="tag">Tag2</span>
+            <span class="tag">Tag3</span>
+           </div>
+         </div>
+       </div>
+  <div class="contact">
+    <h3>Contact and location</h3>
+  </div>
+</div>
+    <div class="login-page">
+        <div class="login-form">
+            <h2>Login</h2>
+            <form>
+                <input type="username" placeholder="username" required>
+                <input type="password" placeholder="password" required>
+                <button type="submit">Login</button>
+            </form>
+        </div>
+    </div>
+    <div class="lower-page">
+        <img src="photo3.jpg" alt="photos" class="lower-photo">
+        <div class="lower-content1">
+            <h3>Add Photos</h3>
+        </div>
+        <div class="lower-content2">
+            <h3>Product name</h3>
+        </div>
+        <div class="lower-content3">
+            <p>Description</p>
+        </div>    
+        <div class="tags">
+            <span class="tag">Tag1</span>
+            <span class="tag">Add Tag</span>
+        </div>
+        <button>Submit</button>
+    </div>
+
+</body>
+</html>
